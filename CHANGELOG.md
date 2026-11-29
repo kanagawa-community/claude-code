@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.1](https://github.com/kanagawa-community/claude-code/compare/1.0.0..1.0.1) - 2026-11-29
+
+### Bug Fixes
+
+- (**statusline**) fall back to wave for an unknown variant - ([b5cf56b](https://github.com/kanagawa-community/claude-code/commit/b5cf56b56db2dce85babbae1406d5f8aaa88390d)) - [@sravioli](https://github.com/sravioli)
+- (**statusline**) keep the row inside the width Claude Code draws - ([636e060](https://github.com/kanagawa-community/claude-code/commit/636e060ebfeff728f6e096a902fe4dedf0c76ddb)) - [@sravioli](https://github.com/sravioli)
+- keep the status line inside the row Claude Code draws (#3) - ([a420193](https://github.com/kanagawa-community/claude-code/commit/a42019373dd2597703a3a849d9ea3e0efcdcf426)) - [@sravioli](https://github.com/sravioli)
+
+---
+
 ## [1.0.0](https://github.com/kanagawa-community/claude-code/compare/f95e11ae6dea8ad3a6f2641c2f503f2b47a05450..1.0.0) - 2026-11-29
 
 ### Features
