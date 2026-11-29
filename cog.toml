@@ -1,4 +1,4 @@
-# Replace `{{REPOSITORY}}` below with the name of this repository.
+# Replace `claude-code` below with the name of this repository.
 #
 # Versions live in git tags only. Maintainers release with scripts/release.sh in
 # the organization .github repository, which opens a pull request that updates
@@ -79,7 +79,7 @@ remote = "github.com"
 
 # Type: `string` (optional)
 # Name of the repository on the remote git platform.
-repository = "{{REPOSITORY}}"
+repository = "claude-code"
 
 # Type: `string` (optional)
 # Owner of the repository on the remote git platform.
