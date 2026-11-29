@@ -1,52 +1,29 @@
-<!-- Replace placeholders. APPLICATION_URL should point to the app's website, or its repository if no site exists. -->
-<!--
-Setting up a new port from this template:
-1. Replace every {{PLACEHOLDER}} in README.md, CONTRIBUTING.md, LICENSE,
-   cog.toml, and install.sh. In install.sh, items() prints each file or folder a
-   variant installs and the folder it goes in. Delete install.sh and uninstall.sh
-   when a plugin manager installs the port instead.
-2. Ports based on another project keep that project's license notice in LICENSE
-   next to their own, and credit it in the header below.
-3. You do not need to tag or protect the repository. Organization maintainers
-   add the branch rules, the description, and the topics when the port is
-   adopted, and they make releases.
-4. Replace the placeholder images in assets/ (see Previews below).
-5. Delete this comment.
--->
 <img align="left" src="https://raw.githubusercontent.com/kanagawa-community/.github/main/assets/branding/logo.png" alt="Kanagawa logo" width="200">
 
-<h3>Kanagawa for <a href="{{APPLICATION_URL}}">{{APPLICATION}}</a></h3>
+<h3>Kanagawa for <a href="https://code.claude.com">Claude Code</a></h3>
 <p>A community-maintained theme inspired by Hokusai's <em>The Great Wave off Kanagawa</em>.</p>
 <p>Using the <a href="https://github.com/rebelot/kanagawa.nvim">Kanagawa palette</a> by <a href="https://github.com/rebelot">Tommaso Laurenzi (rebelot)</a>.</p>
 
-<!-- Replace source placeholders; if source is not on GitHub, use its absolute URL. -->
-<!-- Optional: credit a specific implementation, palette, or other source when applicable. -->
-<!-- Example: Based on [source name](https://absolute-source-url). -->
-<!--
-<p>Based on <a href="{{SOURCE_URL}}">{{SOURCE_NAME}}</a> by <a href="{{AUTHOR_URL}}">{{AUTHOR_NAME}}</a>.</p>
--->
-
-<!-- Wave accents: carpYellow, crystalBlue, autumnRed. Lotus accents: lotusYellow, lotusBlue4, lotusRed. -->
 <p>
-  <a href="https://github.com/kanagawa-community/{{REPOSITORY}}/stargazers">
+  <a href="https://github.com/kanagawa-community/claude-code/stargazers">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;labelColor=1F1F28&amp;color=E6C384">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;labelColor=F2ECBC&amp;color=77713F">
-      <img src="https://img.shields.io/github/stars/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;labelColor=1F1F28&amp;color=E6C384" alt="GitHub stars">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/kanagawa-community/claude-code?style=for-the-badge&amp;labelColor=1F1F28&amp;color=E6C384">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/kanagawa-community/claude-code?style=for-the-badge&amp;labelColor=F2ECBC&amp;color=77713F">
+      <img src="https://img.shields.io/github/stars/kanagawa-community/claude-code?style=for-the-badge&amp;labelColor=1F1F28&amp;color=E6C384" alt="GitHub stars">
     </picture>
   </a>
-  <a href="https://github.com/kanagawa-community/{{REPOSITORY}}/releases/latest">
+  <a href="https://github.com/kanagawa-community/claude-code/releases/latest">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/v/release/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;label=release&amp;labelColor=1F1F28&amp;color=7E9CD8">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/v/release/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;label=release&amp;labelColor=F2ECBC&amp;color=4D699B">
-      <img src="https://img.shields.io/github/v/release/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;label=release&amp;labelColor=1F1F28&amp;color=7E9CD8" alt="Latest release">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/v/release/kanagawa-community/claude-code?style=for-the-badge&amp;label=release&amp;labelColor=1F1F28&amp;color=7E9CD8">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/v/release/kanagawa-community/claude-code?style=for-the-badge&amp;label=release&amp;labelColor=F2ECBC&amp;color=4D699B">
+      <img src="https://img.shields.io/github/v/release/kanagawa-community/claude-code?style=for-the-badge&amp;label=release&amp;labelColor=1F1F28&amp;color=7E9CD8" alt="Latest release">
     </picture>
   </a>
-  <a href="https://github.com/kanagawa-community/{{REPOSITORY}}/issues">
+  <a href="https://github.com/kanagawa-community/claude-code/issues">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;labelColor=1F1F28&amp;color=C34043">
-      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;labelColor=F2ECBC&amp;color=C84053">
-      <img src="https://img.shields.io/github/issues/kanagawa-community/{{REPOSITORY}}?style=for-the-badge&amp;labelColor=1F1F28&amp;color=C34043" alt="Open issues">
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/kanagawa-community/claude-code?style=for-the-badge&amp;labelColor=1F1F28&amp;color=C34043">
+      <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/kanagawa-community/claude-code?style=for-the-badge&amp;labelColor=F2ECBC&amp;color=C84053">
+      <img src="https://img.shields.io/github/issues/kanagawa-community/claude-code?style=for-the-badge&amp;labelColor=1F1F28&amp;color=C34043" alt="Open issues">
     </picture>
   </a>
 </p>
@@ -56,87 +33,109 @@ Setting up a new port from this template:
 
 ## Previews
 
-<!-- Every port must support and preview all three variants. Keep screenshots in this port repository, and use comparable application content in each. The images in assets/ are placeholders: replace all four. -->
-<!-- Terminal-based ports render the three variant images instead of taking them: see https://github.com/kanagawa-community/.github/blob/main/docs/PREVIEWS.md -->
-<!-- showcase.png stacks the three variant images. Build it and the social preview with scripts/finish-previews.sh from https://github.com/kanagawa-community/.github (terminal ports: scripts/render-previews.sh with a scripts/preview.sh hook; ports with a real window: scripts/capture-windows.sh with a scripts/window.sh hook), and keep the variant images in assets/screenshots/. -->
+Claude Code needs an account and answers differently each time, so these images are not a recorded session. `scripts/preview.sh` draws one fixed conversation with the color tokens of each theme file, and runs the real status line on sample data.
 
-![Windows showing {{APPLICATION}} with Kanagawa Lotus, Dragon, and Wave](assets/showcase.png)
+![Windows showing Claude Code with Kanagawa Lotus, Dragon, and Wave](assets/showcase.png)
 
 <details>
 <summary>🌊 Wave</summary>
-<img src="assets/screenshots/wave.png" alt="Screenshot of {{APPLICATION}} using Kanagawa Wave">
+<img src="assets/screenshots/wave.png" alt="Screenshot of Claude Code using Kanagawa Wave">
 </details>
 
 <details>
 <summary>🐉 Dragon</summary>
-<img src="assets/screenshots/dragon.png" alt="Screenshot of {{APPLICATION}} using Kanagawa Dragon">
+<img src="assets/screenshots/dragon.png" alt="Screenshot of Claude Code using Kanagawa Dragon">
 </details>
 
 <details>
 <summary>🪷 Lotus</summary>
-<img src="assets/screenshots/lotus.png" alt="Screenshot of {{APPLICATION}} using Kanagawa Lotus">
+<img src="assets/screenshots/lotus.png" alt="Screenshot of Claude Code using Kanagawa Lotus">
 </details>
 
 ## Requirements
 
-- {{APPLICATION}} {{MINIMUM_VERSION}}
-- {{OTHER_REQUIREMENT}}
+- Claude Code with custom themes: `/theme` lists **New custom theme…** at the end.
+- A terminal with truecolor.
+- The status line, which is optional, needs Python 3.8 or later, `git`, and a
+  [Nerd Font](https://www.nerdfonts.com/) for its icons.
 
 ## Installation
 
-{{INSTALLATION_INSTRUCTIONS}}
+Clone the repository and run `./install.sh`. It copies the three themes to
+`~/.claude/themes`, or to `$CLAUDE_CONFIG_DIR/themes` when that is set. Name the
+variants you want instead, for example `./install.sh dragon lotus`. Run it again
+after `git pull` to update. `./uninstall.sh` takes the same names and removes them.
 
-`./install.sh` installs all three variants. Name the ones you want instead, for
-example `./install.sh dragon lotus`. Run it again after `git pull` to update.
-`./uninstall.sh` takes the same names and removes them.
+Claude Code reloads that folder while it runs. If `~/.claude/themes` did not exist
+when it started, restart it once.
 
 ## Usage
 
-{{QUICK_START_EXAMPLE}}
+Run `/theme` in Claude Code and pick **Kanagawa Wave**, **Kanagawa Dragon**, or
+**Kanagawa Lotus**. Wave and Dragon build on the `dark` preset, and Lotus builds on
+the `light` preset. A token the theme does not set keeps the preset's color.
 
-<!-- Optional sections: keep only those useful for this port. -->
+### Status line
 
-<!--
-## Configuration
+The status line is optional. `./install.sh statusline` copies it to
+`~/.claude/statusline` and prints the setting to add to
+`~/.claude/settings.json`:
 
-{{CONFIGURATION_DETAILS}}
--->
+```json
+{
+  "statusLine": {
+    "type": "command",
+    "command": "KANAGAWA_VARIANT=wave python3 ~/.claude/statusline/statusline.py"
+  }
+}
+```
 
-<!--
-## API
+`KANAGAWA_VARIANT` is `wave` (default), `dragon`, or `lotus`. Use the same variant
+as your theme. The row shows:
 
-{{PUBLIC_API_DETAILS}}
--->
+- left: model, context fill, folder (a worktree shows its repository's path and a tree icon), and git state;
+- right: five-hour usage with its reset countdown, seven-day usage, cost, and session time.
 
-<!--
-## Integrations
-
-{{INTEGRATION_DETAILS}}
--->
-
-<!--
 ## Palette
 
-{{PALETTE_DETAILS}}
-Link the shared palette and list only the colors this port maps in its own way.
-Do not copy the palette tables.
--->
+Every color comes from the shared
+[palette](https://github.com/kanagawa-community/.github/blob/main/docs/PALETTE.md),
+picked by role, so each variant uses its own value for the same role.
+`scripts/generate.py` holds the table that maps each Claude Code color token to a
+role. The main choices:
 
-<!--
+| Claude Code token                    | Palette role                            |
+| ------------------------------------ | --------------------------------------- |
+| `text`, `inverseText`                | `ui.fg`, `ui.bg`                        |
+| `claude`                             | `syn.constant`                          |
+| `permission`, `ide`                  | `syn.fun`                               |
+| `suggestion`                         | `syn.special1`                          |
+| `success`, `error`, `warning`        | `diag.ok`, `diag.error`, `diag.warning` |
+| `diffAdded`, `diffRemoved`           | `diff.add`, `diff.delete`               |
+| `inactive`, `subtle`, `promptBorder` | `syn.comment`, `ui.nontext`             |
+| fullscreen message backgrounds       | `ui.bg_p1`, `ui.bg_p2`, `ui.bg_m1`      |
+
+A shimmer token takes a lighter neighbour of the color it animates. The subagent
+and rainbow tokens use the terminal and syntax roles.
+
 ## Accessibility
 
-{{ACCESSIBILITY_DETAILS}}
-Describe tested foreground/background pairs and known limitations. Avoid blanket
-WCAG claims unless verified.
--->
+Nobody has measured the contrast of the pairs this port ships yet. The theme does
+not change a palette color to improve contrast. To change a color, open an issue in
+the [.github repository](https://github.com/kanagawa-community/.github/issues).
+
+## Credits
+
+The colors come from [kanagawa.nvim](https://github.com/rebelot/kanagawa.nvim) by
+Tommaso Laurenzi. The status line comes from a personal script of the maintainer.
 
 ## Issues and contributions
 
 Report bugs and request changes in this port's
-[issue tracker](ISSUES_URL). Contributions are welcome.
+[issue tracker](https://github.com/kanagawa-community/claude-code/issues). Contributions are welcome.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
 
 ## License
 
-{{LICENSE_TYPE}}. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).

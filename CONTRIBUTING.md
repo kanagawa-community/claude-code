@@ -1,10 +1,4 @@
-<!--
-Fill in the placeholders and keep this file short. The organization guide
-already covers commits, checks, and pull requests, so link to it instead of
-repeating it. Replace every {{PLACEHOLDER}} and delete this comment.
--->
-
-# Contributing to Kanagawa for {{APPLICATION}}
+# Contributing to Kanagawa for Claude Code
 
 Thanks for helping. This port follows the
 [Kanagawa community contributing guide](https://github.com/kanagawa-community/.github/blob/main/.github/CONTRIBUTING.md),
@@ -13,11 +7,11 @@ changes are reviewed. This page covers only what is specific to this port.
 
 ## Where to report what
 
-- Problems with the theme in {{APPLICATION}}, such as wrong colors, poor
+- Problems with the theme in Claude Code, such as wrong colors, poor
   contrast, or a missing variant, belong in this repository's
-  [issue tracker](https://github.com/kanagawa-community/{{REPOSITORY}}/issues).
-- Problems in {{APPLICATION}} itself belong with its maintainers, not here. Start
-  from the [application's page]({{APPLICATION_URL}}).
+  [issue tracker](https://github.com/kanagawa-community/claude-code/issues).
+- Problems in Claude Code itself belong with its maintainers, not here. Start
+  from the [application's page](https://code.claude.com).
 - Changes to the colors themselves belong in the
   [shared palette](https://github.com/kanagawa-community/.github/blob/main/docs/PALETTE.md),
   not in this port. Open an issue in the
@@ -36,7 +30,16 @@ To read the colors from a script, use the machine-readable
 
 ## Working on this port
 
-{{DEVELOPMENT_INSTRUCTIONS}}
+`scripts/generate.py` writes every theme file and `statusline/colors.json`
+from the shared palette, by role. Do not edit those files or a color value in them.
+To change a theme:
+
+1. Change the role mapping in `scripts/generate.py`.
+2. Run `scripts/generate.py`.
+3. Commit its output.
+
+CI fails if a committed file differs from the generator output. To try a change,
+copy a theme to `~/.claude/themes/` and pick it in `/theme`.
 
 <!--
 Say how to try a change locally, which files are generated and how to regenerate
