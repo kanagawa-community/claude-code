@@ -1,0 +1,47 @@
+{
+  "wave": {
+    "blue": "#7e9cd8",
+    "special": "#938aa9",
+    "dim": "#727169",
+    "cyan": "#6a9589",
+    "changed": "#dca561",
+    "bright_cyan": "#7aa89f",
+    "ok": "#98bb6c",
+    "warn": "#ff9e3b",
+    "err": "#e82424",
+    "accent": "#ffa066",
+    "yellow": "#e6c384",
+    "sky": "#7fb4ca",
+    "fg": "#dcd7ba"
+  },
+  "dragon": {
+    "blue": "#8ba4b0",
+    "special": "#7a8382",
+    "dim": "#737c73",
+    "cyan": "#8ea4a2",
+    "changed": "#dca561",
+    "bright_cyan": "#7aa89f",
+    "ok": "#98bb6c",
+    "warn": "#ff9e3b",
+    "err": "#e82424",
+    "accent": "#b6927b",
+    "yellow": "#c4b28a",
+    "sky": "#7fb4ca",
+    "fg": "#c5c9c5"
+  },
+  "lotus": {
+    "blue": "#4d699b",
+    "special": "#766b90",
+    "dim": "#8a8980",
+    "cyan": "#597b75",
+    "changed": "#de9800",
+    "bright_cyan": "#5e857a",
+    "ok": "#6f894e",
+    "warn": "#e98a00",
+    "err": "#e82424",
+    "accent": "#cc6d00",
+    "yellow": "#77713f",
+    "sky": "#6693bf",
+    "fg": "#545464"
+  }
+}
