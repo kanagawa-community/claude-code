@@ -12,7 +12,8 @@ def fg(hex_):
 # Colors come from colors.json, written by scripts/generate.py from the shared palette.
 # Pick the variant with $KANAGAWA_VARIANT (wave, dragon or lotus); wave is the default.
 VARIANT = os.environ.get("KANAGAWA_VARIANT", "wave")
-COLORS = json.load(open(os.path.join(os.path.dirname(os.path.realpath(__file__)), "colors.json")))[VARIANT]
+PALETTES = json.load(open(os.path.join(os.path.dirname(os.path.realpath(__file__)), "colors.json")))
+COLORS = PALETTES.get(VARIANT) or PALETTES["wave"]  # an unknown variant falls back to wave
 BLUE, SPECIAL, DIM = fg(COLORS["blue"]), fg(COLORS["special"]), fg(COLORS["dim"])
 CYAN, CHANGED, BRIGHT_CYAN = fg(COLORS["cyan"]), fg(COLORS["changed"]), fg(COLORS["bright_cyan"])
 OK, WARN, ERR = fg(COLORS["ok"]), fg(COLORS["warn"]), fg(COLORS["err"])
