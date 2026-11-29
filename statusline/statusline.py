@@ -12,11 +12,13 @@ def fg(hex_):
 # Colors come from colors.json, written by scripts/generate.py from the shared palette.
 # Pick the variant with $KANAGAWA_VARIANT (wave, dragon or lotus); wave is the default.
 VARIANT = os.environ.get("KANAGAWA_VARIANT", "wave")
-COLORS = json.load(open(os.path.join(os.path.dirname(os.path.realpath(__file__)), "colors.json")))[VARIANT]
+PALETTES = json.load(open(os.path.join(os.path.dirname(os.path.realpath(__file__)), "colors.json")))
+COLORS = PALETTES.get(VARIANT) or PALETTES["wave"]  # an unknown variant falls back to wave
 BLUE, SPECIAL, DIM = fg(COLORS["blue"]), fg(COLORS["special"]), fg(COLORS["dim"])
 CYAN, CHANGED, BRIGHT_CYAN = fg(COLORS["cyan"]), fg(COLORS["changed"]), fg(COLORS["bright_cyan"])
 OK, WARN, ERR = fg(COLORS["ok"]), fg(COLORS["warn"]), fg(COLORS["err"])
 ANTHROPIC, YELLOW, SKY = fg(COLORS["accent"]), fg(COLORS["yellow"]), fg(COLORS["sky"])
+MARGIN = 4  # columns the status line row is narrower than the terminal
 RST = "\033[0m"
 
 
@@ -172,7 +174,7 @@ def main():
 
     box = lambda item: paint(DIM, "[") + item + paint(DIM, "]")
     l, r = " ".join(map(box, left)), " ".join(map(box, right))
-    pad = width() - visible(l) - visible(r)  # flush right
+    pad = width() - MARGIN - visible(l) - visible(r)  # flush right
     # shortcut: the right side aligns only when a terminal reports a width; otherwise it follows the left, one space apart.
     print(l + (" " * pad if pad > 1 else " ") + r)
 
