@@ -112,16 +112,23 @@ def width():
     return size("/dev/tty") or int(os.environ.get("COLUMNS") or 0)  # $COLUMNS: for a renderer with no terminal
 
 
+def epoch(value):
+    # The reset time may arrive as epoch seconds or an ISO 8601 string.
+    if isinstance(value, str):
+        return datetime.fromisoformat(value.replace("Z", "+00:00")).timestamp()
+    return float(value)
+
+
 def countdown(reset):
-    # The reset time may arrive as epoch seconds or an ISO 8601 string; nothing is shown if it is missing or past.
+    # Nothing is shown if the time is missing, unreadable or past.
     try:
-        if isinstance(reset, str):
-            reset = datetime.fromisoformat(reset.replace("Z", "+00:00")).timestamp()
-        left = int(reset - time.time())
+        left = int(epoch(reset) - time.time())
     except Exception:
         return ""
     if left <= 0:
         return ""
+    if left > 86400:
+        return f"{left // 86400}d"
     h, m = divmod(left // 60, 60)
     return f"{h}h{m:02d}m" if h else f"{m}m"
 
@@ -150,6 +157,15 @@ def main():
     five = (rl.get("five_hour") or {}).get("used_percentage")
     reset = countdown((rl.get("five_hour") or {}).get("resets_at"))
     week = (rl.get("seven_day") or {}).get("used_percentage")
+    # Estimate: weekly use so far, spread over the week elapsed, runs out at this pace.
+    hit = ""
+    try:
+        week_end = epoch((rl.get("seven_day") or {}).get("resets_at"))
+        now, elapsed = time.time(), time.time() - (week_end - 7 * 86400)
+        if week and elapsed > 0:
+            hit = countdown(now + (100 - week) * elapsed / week)  # shown even past the reset: the pace still says when
+    except Exception:
+        pass
 
     size = (d.get("context_window") or {}).get("context_window_size")
     ico = lambda glyph, color: paint(color, glyph + " ")
@@ -166,7 +182,7 @@ def main():
     if five is not None:
         right.append(ico("\uf017", BRIGHT_CYAN) + paint(level(five), f"{five:.0f}%") + (paint(DIM, f" \u21bb {reset}") if reset else ""))
     if week is not None:
-        right.append(ico("\uf073", SKY) + paint(level(week), f"{week:.0f}%"))
+        right.append(ico("\uf073", SKY) + paint(level(week), f"{week:.0f}%") + (paint(DIM, f" ~{hit}") if hit else ""))
     if cost is not None:
         right.append(ico("\uf155", OK) + paint(DIM, f"{cost:.2f}"))
     if dur_ms:  # the theme's [exec time] slot, as session time
